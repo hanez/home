@@ -18,7 +18,7 @@ alias gitp='git push'
 alias gitpp='git pull'
 alias gits='git status'
 
-alias i='irc9 -s -c ff8800'
+alias i='irc9 -s -c 5c5cff --colored'
 
 alias kubectl="minikube kubectl --"
 
