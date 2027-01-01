@@ -219,7 +219,7 @@ internetmenu = {
     { "vivaldi", "/usr/bin//vivaldi", "/usr/share/icons/hicolor/scalable/vivaldi.svg" },
 }
 multimediamenu = {
-    { "acidrip", "/usr/bin/acidrip", "/usr/share/pixmaps/acidrip.png" },
+--    { "acidrip", "/usr/bin/acidrip", "/usr/share/pixmaps/acidrip.png" },
     { "audex", "/usr/bin/audex", "/usr/share/icons/hicolor/scalable/apps/org.kde.audex.svg" },
     { "brasero", "/usr/bin/brasero", "/usr/share/icons/hicolor/48x48/apps/brasero.png" },
     { "demon editor", "/usr/bin/demon-editor", "/usr/share/icons/hicolor/scalable/apps/demon-editor.svg" },
