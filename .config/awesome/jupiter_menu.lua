@@ -212,7 +212,7 @@ internetmenu = {
     { "opera", "/usr/bin/opera", "/usr/share/pixmaps/opera.xpm" },
     { "qutebrowser", "/usr/bin/qutebrowser", "/usr/share/icons/hicolor/scalable/apps/qutebrowser.svg" },
     { "rssguard", "/usr/bin/rssguard", "/usr/share/icons/hicolor/512x512/apps/io.github.martinrotter.rssguard.png" },
----    { "seamonkey", "/usr/bin/seamonkey", "/usr/share/pixmaps/seamonkey.png" },
+    { "seamonkey", "/usr/bin/seamonkey", "/usr/share/icons/hicolor/48x48/apps/seamonkey.png" },
     { "tor browser", "/usr/bin/tor-browser", "/usr/share/icons/hicolor/scalable/apps/tor-browser.svg" },
     { "transmission", "/usr/bin/transmission-gtk", "/usr/share/icons/hicolor/scalable/apps/transmission-gtk.svg" },
     { "vimb", "/usr/bin/vimb", appicon },
